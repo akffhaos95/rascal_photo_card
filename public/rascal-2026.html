@@ -5,7 +5,7 @@
 @media(max-width:780px){.grid{grid-template-columns:1fr}.names{max-height:140px;overflow:auto;padding:2px 3px 6px}}@media(max-width:510px){.cards{grid-template-columns:minmax(0,1fr);max-width:385px;width:100%;margin:auto}.names{max-height:114px}.panel>h2{margin-top:.3rem}}
 </style></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
 <div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div></article><article class="panel"><h2>뒷면</h2><div class="card back" id="back"></div></article></section></div>
-<footer>2026 시즌 엑셀 집계 기준 · ‘—’는 원본에 값이 없거나 해당 기록이 없음을 뜻해요. 수비장은 확인된 2026 라인업에서의 포지션별 경기 수 기준이에요. 실제 수비 이닝은 아니에요.</footer></main>
+<footer>2026 시즌 엑셀 집계 기준 · ‘—’는 원본에 값이 없거나 해당 기록이 없음을 뜻해요. 수비장은 확인된 2026 라인업에서의 포지션별 경기 수 기준이에요. 실제 수비 이닝은 아니에요. 수비장의 ‘없음’은 확인된 수비 위치가 없다는 뜻이에요.</footer></main>
 <script type="application/json" id="season-data">{
   "season": 2026,
   "players": [
@@ -992,8 +992,8 @@
 // Independent SVG component: the input is importance (0–100), not innings.
 const FIELD_VIEWBOX=Object.freeze({width:560,height:510});
 const POSITIONS=Object.freeze({
- 1:['투수',280,316],2:['포수',280,456],3:['1루수',383,309],4:['2루수',344,257],
- 5:['3루수',175,307],6:['유격수',219,256],7:['좌익수',134,216],8:['중견수',280,128],9:['우익수',428,215],
+ 1:['투수',280,316],2:['포수',280,448],3:['1루수',383,309],4:['2루수',344,257],
+ 5:['3루수',175,307],6:['유격수',219,256],7:['좌익수',134,203],8:['중견수',280,128],9:['우익수',428,202],
 });
 function positionWeights(pairs){
  const result=new Map();
@@ -1052,7 +1052,7 @@ const icon=k=>k==='steal'?stealIcon:'<svg viewBox="0 0 40 40" aria-hidden="true"
 function select(p){
  const b=p.bat,pit=p.pitch;
  $('front').innerHTML='<div class="front-head"><div>RASCAL<small>PLAYER COLLECTION</small></div><span>2026</span></div>'+
- ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+h(p.fieldRole||'수비 라인업 미확인')+'</small>')+'</div>')+
+ ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+'없음'+'</small>')+'</div>')+
  '<div class="front-id'+(p.number?' with-number':'')+'">'+(p.number?'<span class="number">'+h(p.number)+'</span>':'')+
  '<strong class="front-name">'+h(p.name)+'</strong><p class="english">'+h(p.english)+'</p></div>';
  const bars=[['타율',b.avg],['출루율',b.obp],['장타율',b.slg]];
