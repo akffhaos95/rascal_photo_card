@@ -1,11 +1,11 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RASCAL 2026 | 선수 카드</title>
 <style>
 :root{color-scheme:dark;font-family:system-ui,"Malgun Gothic",sans-serif;--navy:#1a1e30;--orange:#ec5401;--paper:#fbf9f5;--ink:#182234;background:#0f1421;color:#eef2fa}*{box-sizing:border-box}body{margin:0}button,a{font:inherit}main{max-width:1200px;margin:auto;padding:clamp(16px,4vw,48px)}header{display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:space-between;padding:0 0 22px;border-bottom:1px solid #344057}.over{letter-spacing:.18em;color:#ff9770;font-weight:800;font-size:.73rem;margin:0}h1{font-size:clamp(1.9rem,4vw,3.45rem);line-height:1;margin:.38rem 0}.sub{margin:.7rem 0 0;color:#aebbd1;font-size:.91rem}.download{color:#ffd4ba;border:1px solid #46516b;border-radius:6px;padding:.55rem .8rem;text-decoration:none}.grid{display:grid;grid-template-columns:195px minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:24px}aside h2{font-size:1rem;margin:0 0 .65rem}.names{display:flex;flex-wrap:wrap;gap:7px}.names button{border:1px solid #3b465f;color:#dbe5f4;background:#1a2438;border-radius:7px;padding:.45rem .63rem;cursor:pointer;font-size:.87rem}.names button[aria-pressed=true]{background:#ffad80;border-color:#ffad80;color:#231724;font-weight:850}button:focus-visible,a:focus-visible{outline:2px solid #ffbe92;outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px);align-items:start}.panel{min-width:0}.panel>h2{margin:0 0 .55rem;color:#aebbd1;font-size:.8rem}.card{aspect-ratio:54/86;width:100%;overflow:hidden;position:relative;container-type:inline-size;box-shadow:0 16px 35px #07080c97}.front{isolation:isolate;background:radial-gradient(ellipse at 8% 32%,#244772 0%,transparent 64%),radial-gradient(ellipse at 100% 58%,#7b3528 0%,transparent 52%),linear-gradient(170deg,#202943,#151a29 55%,#131929)}.front:before,.front:after{content:"";position:absolute;pointer-events:none;z-index:-1}.front:before{inset:0;background:repeating-linear-gradient(146deg,transparent 0 11cqw,#d0e2ff10 11.1cqw 11.3cqw,transparent 11.4cqw 20cqw);mask-image:linear-gradient(transparent,#000 30%,#000 78%,transparent)}.front:after{width:150%;height:4.2cqw;left:-25%;bottom:27%;transform:rotate(-16deg);background:linear-gradient(90deg,#385d90,transparent 52%,#fd8745);box-shadow:0 1.2cqw 0 #e3b19742}.front-head{position:absolute;inset:8% 8% auto;display:flex;justify-content:space-between;color:#fff1df;font-weight:900;letter-spacing:.13em;font-size:5cqw}.front-head small{font-size:2.2cqw;display:block;letter-spacing:.16em;color:#c1d3ec;margin-top:.5cqw}.defense{position:absolute;top:26%;right:8%;width:26%}.defense svg{display:block;width:100%;height:auto}.defense small{display:block;color:#d8e2f8;background:#182239c9;border-radius:1cqw;padding:.55cqw;text-align:center;font-size:2.55cqw}.defense.empty svg{opacity:.48}.front-id{position:absolute;inset:auto 8% 10%;display:grid;grid-template-columns:26% minmax(0,1fr);align-items:end}.front-id:not(.with-number){grid-template-columns:1fr}.number{font-size:clamp(0px,15cqw,300px);line-height:.83;font-style:italic;font-weight:950;letter-spacing:-.1em;background:linear-gradient(175deg,#fff1c6,#f48938 60%,#e64710);color:transparent;background-clip:text}.front-name{font-size:10.4cqw;line-height:1.24;letter-spacing:-.06em;font-style:italic;font-weight:950;color:#fff3d8;text-align:right;overflow-wrap:anywhere}.english{grid-column:1/-1;text-align:right;color:#d4e6ff;font-size:3cqw;letter-spacing:.12em;margin:.42em 0 0}.english:empty{display:none}
-.back{background:var(--paper);color:var(--ink)}.back-inner{padding:7.1cqw 8cqw;font-size:3.65cqw}.back-top{display:flex;justify-content:space-between;font-weight:900;letter-spacing:.1em;font-size:3.6cqw;color:#883d23}.back-id{display:flex;justify-content:space-between;align-items:baseline;margin:2cqw 0 3cqw;border-bottom:.38cqw solid #d6dbe2;padding-bottom:2.3cqw}.back-id strong{font-size:7.6cqw;line-height:1}.back-id span{font-size:5.3cqw;color:#ab4626;font-weight:900}.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5cqw;margin-bottom:4cqw}.hero div{border-radius:1.7cqw;background:#e9edf2;padding:1.55cqw}.hero label,.metrics label{display:block;font-size:3.6cqw;color:#43516a;font-weight:760}.hero b{display:block;font-size:6.6cqw;font-variant-numeric:tabular-nums;line-height:1.2}.hero div:first-child b{color:#aa4728}h3{font-size:4.3cqw;margin:.6em 0 .36em}.bars{display:grid;gap:1.3cqw}.bars>div{display:grid;grid-template-columns:18cqw 1fr 13cqw;align-items:center;gap:1.2cqw}.track{height:2.2cqw;background:#e2e7ed;border-radius:2cqw}.track i{height:100%;display:block;background:linear-gradient(90deg,#254271,#d9622b);border-radius:2cqw}.bars b{text-align:right}.metrics{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1cqw;row-gap:2cqw;padding:2.1cqw 0;margin-top:3cqw;border-top:.35cqw solid #d6dbe2;font-variant-numeric:tabular-nums}.metrics b{font-size:4.6cqw}.note{margin:1cqw 0;font-size:3.1cqw;color:#4c5b73}.badge{display:grid;grid-template-columns:9.5cqw 1fr;align-items:center;gap:2cqw;padding:1.7cqw;margin-top:3cqw;border-radius:2.4cqw;background:#fff0df;border:1px solid #ead3ba}.badge svg{width:8cqw;height:8cqw}.badge strong{display:block;font-size:4.7cqw}.badge small{font-size:3.1cqw}footer{color:#aebbd1;font-size:.82rem;margin-top:24px}
+.back{background:var(--paper);color:var(--ink)}.back-inner{padding:7.1cqw 8cqw;font-size:3.65cqw}.back-top{display:flex;justify-content:space-between;font-weight:900;letter-spacing:.1em;font-size:3.6cqw;color:#883d23}.back-id{display:flex;justify-content:space-between;align-items:baseline;margin:2cqw 0 3cqw;border-bottom:.38cqw solid #d6dbe2;padding-bottom:2.3cqw}.back-id strong{font-size:7.6cqw;line-height:1}.back-id span{font-size:5.3cqw;color:#ab4626;font-weight:900}.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5cqw;margin-bottom:4cqw}.hero div{border-radius:1.7cqw;background:#e9edf2;padding:1.55cqw}.hero label,.metrics label{display:block;font-size:3.6cqw;color:#43516a;font-weight:760}.hero b{display:block;font-size:6.6cqw;font-variant-numeric:tabular-nums;line-height:1.2}.hero div:first-child b{color:#aa4728}h3{font-size:4.3cqw;margin:.6em 0 .36em}.bars{display:grid;gap:1.3cqw}.bars>div{display:grid;grid-template-columns:18cqw 1fr 13cqw;align-items:center;gap:1.2cqw}.track{height:2.2cqw;background:#e2e7ed;border-radius:2cqw}.track i{height:100%;display:block;background:linear-gradient(90deg,#254271,#d9622b);border-radius:2cqw}.bars b{text-align:right}.metrics{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1cqw;row-gap:2cqw;padding:2.1cqw 0;margin-top:3cqw;border-top:.35cqw solid #d6dbe2;font-variant-numeric:tabular-nums}.metrics b{font-size:4.6cqw}.note{margin:1cqw 0;font-size:3.1cqw;color:#4c5b73}.badge{display:grid;grid-template-columns:9.5cqw 1fr;align-items:center;gap:2cqw;padding:1.7cqw;margin-top:3cqw;border-radius:2.4cqw;background:#fff0df;border:1px solid #ead3ba}.badge svg{width:8cqw;height:8cqw}.badge strong{display:block;font-size:4.7cqw}.badge small{font-size:3.1cqw}.story-picker{display:flex;flex-wrap:wrap;align-items:center;gap:.36rem;margin-top:.75rem;font-size:.82rem;color:#aebbd1}.story-picker[hidden]{display:none}.story-picker button{min-width:1.9rem;border-radius:6px;border:1px solid #53617a;color:#e5edf8;background:#202b42;padding:.3rem .48rem;cursor:pointer;font-size:.82rem}.story-picker button[aria-pressed=true]{background:#ffb184;color:#211724;border-color:#ffb184;font-weight:800}footer{color:#aebbd1;font-size:.82rem;margin-top:24px}
 @media(max-width:780px){.grid{grid-template-columns:1fr}.names{max-height:140px;overflow:auto;padding:2px 3px 6px}}@media(max-width:510px){.cards{grid-template-columns:minmax(0,1fr);max-width:385px;width:100%;margin:auto}.names{max-height:114px}.panel>h2{margin-top:.3rem}}
 </style></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
-<div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div></article><article class="panel"><h2>뒷면</h2><div class="card back" id="back"></div></article></section></div>
-<footer>2026 시즌 엑셀 집계 기준 · ‘—’는 원본에 값이 없거나 해당 기록이 없음을 뜻해요. 수비장은 확인된 2026 라인업에서의 포지션별 경기 수 기준이에요. 실제 수비 이닝은 아니에요. 수비장의 ‘없음’은 확인된 수비 위치가 없다는 뜻이에요.</footer></main>
+<div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div></article><article class="panel"><h2>뒷면</h2><div class="card back" id="back"></div><nav class="story-picker" id="story-picker" aria-label="특이기록 선택" hidden></nav></article></section></div>
+<footer>2026 시즌 엑셀 집계 기준 · ‘—’는 원본에 값이 없거나 해당 기록이 없음을 뜻해요. 특이기록은 2026년에 나온 기록 또는 여러 시즌의 코모도 기록지를 합산한 비교예요. 수비장은 확인된 2026 라인업에서의 포지션별 경기 수 기준이에요. 실제 수비 이닝은 아니에요. 수비장의 ‘없음’은 확인된 수비 위치가 없다는 뜻이에요.</footer></main>
 <script type="application/json" id="season-data">{
   "season": 2026,
   "players": [
@@ -37,9 +37,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "담장을 넘긴 날",
-        "2026.05.03 그라망전 · 홈런 1개",
+        "2회, 담장을 넘겼다",
+        "2026.05.03 그라망전 · 2회 홈런 1개",
         "bat"
+      ],
+      "stories": [
+        [
+          "2회, 담장을 넘겼다",
+          "2026.05.03 그라망전 · 2회 홈런 1개",
+          "bat"
+        ],
+        [
+          "해 뜨면 먼저 치는 철",
+          "2023~25시즌 오전 경기 타율 .583 (12타수 7안타) · 그 외 .276",
+          "sun"
+        ],
+        [
+          "2루수로 적힌 날엔 달랐다",
+          "2023~25시즌 2루수 표기 타율 .450 (20타수 9안타) · 그 외 .286",
+          "bat"
+        ],
+        [
+          "삼진 칸을 비워뒀다",
+          "2026시즌 10타석 · 삼진 0개",
+          "bat"
+        ]
       ]
     },
     {
@@ -65,9 +87,16 @@
       "positions": [],
       "fieldRole": "",
       "highlight": [
-        "한 경기에 두 장타",
-        "2026시즌 1경기 · 3타수 2안타 · 2루타·3루타",
+        "단타는 건너뛰었다",
+        "2026시즌 1경기 · 2안타 모두 장타 (2루타·3루타)",
         "bat"
+      ],
+      "stories": [
+        [
+          "단타는 건너뛰었다",
+          "2026시즌 1경기 · 2안타 모두 장타 (2루타·3루타)",
+          "bat"
+        ]
       ]
     },
     {
@@ -118,9 +147,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2026.05.31 바스터즈B전 · 한 경기 4도루",
+        "발로 바꾼 점수판",
+        "2026.05.31 바스터즈B전 · 3타수 2안타 · 4도루 · 3득점",
         "steal"
+      ],
+      "stories": [
+        [
+          "발로 바꾼 점수판",
+          "2026.05.31 바스터즈B전 · 3타수 2안타 · 4도루 · 3득점",
+          "steal"
+        ],
+        [
+          "삼진이 쌓인 마운드",
+          "2026.08.23 엑스터시전 · 3이닝 · 7탈삼진 / 13타자 상대",
+          "k"
+        ],
+        [
+          "철민 다음은 내 차례",
+          "2023~25시즌 이철민 직후 · 9타수 5안타 .556 (그 외 .423)",
+          "bat"
+        ],
+        [
+          "블루웨이브전엔 장타가 나왔다",
+          "2023·25시즌 확인된 블루웨이브전 2경기에서 장타 3개",
+          "bat"
+        ],
+        [
+          "독도코리아, 타자들이 막힌 날",
+          "2023·25시즌 독도코리아 피안타율 .125 (24타수 3안타) · 그 외 .262",
+          "k"
+        ]
       ]
     },
     {
@@ -146,9 +202,26 @@
       "positions": [],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2024시즌 KBT한전전 · 한 경기 3도루",
-        "steal"
+        "24년과 25년, 타석이 달라졌다",
+        "확보한 경기 타율 2024년 .314 (35타수) → 2025년 .583 (12타수)",
+        "bat"
+      ],
+      "stories": [
+        [
+          "24년과 25년, 타석이 달라졌다",
+          "확보한 경기 타율 2024년 .314 (35타수) → 2025년 .583 (12타수)",
+          "bat"
+        ],
+        [
+          "영준의 6번 타석",
+          "2024~25시즌 6번 타순 타율 .500 (8타수 4안타) · 그 외 .359",
+          "bat"
+        ],
+        [
+          "한 경기에서 치고 뛰고 홈까지",
+          "2026시즌 1경기 · 1안타 · 1도루 · 1득점",
+          "steal"
+        ]
       ]
     },
     {
@@ -191,9 +264,26 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "홈을 밟은 날",
-        "2026.12.13 슈퍼나인전 · 한 경기 3득점",
-        "steal"
+        "9번에서 다시 시작",
+        "2023~26시즌 9번 타순 타율 .452 (31타수 14안타) · 그 외 .216",
+        "bat"
+      ],
+      "stories": [
+        [
+          "9번에서 다시 시작",
+          "2023~26시즌 9번 타순 타율 .452 (31타수 14안타) · 그 외 .216",
+          "bat"
+        ],
+        [
+          "23년과 26년, 타석이 달라졌다",
+          "확보한 경기 타율 2023년 .174 (23타수) → 2026년 .500 (12타수)",
+          "bat"
+        ],
+        [
+          "홈을 3번 밟은 날",
+          "2026.12.13 슈퍼나인전 · 2타수 2안타 · 3득점",
+          "steal"
+        ]
       ]
     },
     {
@@ -224,9 +314,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2026.05.31 바스터즈B전 · 한 경기 3도루",
-        "steal"
+        "철민, 내 뒤에 너 있다",
+        "2023~26시즌 이철민 직후 · 11타수 6안타 .545 (그 외 .406)",
+        "bat"
+      ],
+      "stories": [
+        [
+          "철민, 내 뒤에 너 있다",
+          "2023~26시즌 이철민 직후 · 11타수 6안타 .545 (그 외 .406)",
+          "bat"
+        ],
+        [
+          "SH전력전, 멀티히트가 반복됐다",
+          "2024~25시즌 SH전력전 멀티히트 2경기 · 그 경기들 합계 7타수 5안타",
+          "bat"
+        ],
+        [
+          "독도코리아전엔 장타가 나왔다",
+          "2023·25시즌 확인된 독도코리아전 3경기에서 장타 3개",
+          "bat"
+        ],
+        [
+          "출루한 뒤가 더 바빴다",
+          "2026.05.31 바스터즈B전 · 1안타 · 3도루 · 2득점",
+          "steal"
+        ],
+        [
+          "초반부터 배트가 뜨거웠다",
+          "2023~26시즌 1~3회 · 97타수 54안타 .557 · 나머지 .359",
+          "bat"
+        ]
       ]
     },
     {
@@ -283,9 +400,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "일찍 일어나는 새",
-        "2023–26시즌 오전 경기 · 12타수 6안타 · 타율 .500",
-        "sun"
+        "마운드 명찰, 타석 본색",
+        "2024~26시즌 투수 표기 타율 .545 (11타수 6안타) · 그 외 .333",
+        "bat"
+      ],
+      "stories": [
+        [
+          "마운드 명찰, 타석 본색",
+          "2024~26시즌 투수 표기 타율 .545 (11타수 6안타) · 그 외 .333",
+          "bat"
+        ],
+        [
+          "대구고, 타자들이 막힌 날",
+          "2023~26시즌 대구고 피안타율 .326 (95타수 31안타) · 그 외 .455",
+          "k"
+        ],
+        [
+          "일찍 일어나는 새",
+          "2023~26시즌 오전 경기 타율 .500 (12타수 6안타) · 그 외 .350",
+          "sun"
+        ],
+        [
+          "초반부터 배트가 뜨거웠다",
+          "2023~26시즌 1~3회 · 19타수 9안타 .474 · 나머지 .308",
+          "bat"
+        ],
+        [
+          "삼진 칸을 비워뒀다",
+          "2026시즌 10타석 · 삼진 0개",
+          "bat"
+        ]
       ]
     },
     {
@@ -330,9 +474,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2023시즌 액스터시전 · 한 경기 3도루",
-        "steal"
+        "우익수로 적힌 날",
+        "2023·24·26시즌 우익수 표기 타율 .361 (36타수 13안타) · 그 외 .111",
+        "bat"
+      ],
+      "stories": [
+        [
+          "우익수로 적힌 날",
+          "2023·24·26시즌 우익수 표기 타율 .361 (36타수 13안타) · 그 외 .111",
+          "bat"
+        ],
+        [
+          "2번 타석에 맞는 리듬",
+          "2023~24시즌 2번 타순 타율 .444 (9타수 4안타) · 그 외 .242",
+          "bat"
+        ],
+        [
+          "해 뜨면 먼저 치는 타자",
+          "2023~26시즌 오전 경기 타율 .400 (15타수 6안타) · 그 외 .265",
+          "sun"
+        ],
+        [
+          "삼진 칸을 비워뒀다",
+          "2026시즌 13타석 · 삼진 0개",
+          "bat"
+        ]
       ]
     },
     {
@@ -363,9 +529,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "타점 몰아치기",
-        "2024시즌 DNUE전 · 한 경기 3타점",
+        "2루에 이름 올린 날",
+        "2023~25시즌 2루수 표기 타율 .364 (44타수 16안타) · 그 외 .059",
         "bat"
+      ],
+      "stories": [
+        [
+          "2루에 이름 올린 날",
+          "2023~25시즌 2루수 표기 타율 .364 (44타수 16안타) · 그 외 .059",
+          "bat"
+        ],
+        [
+          "8번 타석에 맞는 리듬",
+          "2023~25시즌 8번 타순 타율 .500 (8타수 4안타) · 그 외 .245",
+          "bat"
+        ],
+        [
+          "오후에 살아나는 배트",
+          "2023~25시즌 오후 경기 타율 .370 (27타수 10안타) · 그 외 .206",
+          "sun"
+        ],
+        [
+          "방천2인조에선 배트가 달랐다",
+          "2023~25시즌 방천2인조 타율 .375 (16타수 6안타) · 그 외 .244",
+          "bat"
+        ]
       ]
     },
     {
@@ -401,8 +589,25 @@
       "fieldRole": "",
       "highlight": [
         "상원고가 편하다",
-        "2023–26시즌 상원고 · 19타수 7안타 · 타율 .368",
+        "2023~25시즌 상원고 타율 .368 (19타수 7안타) · 그 외 .235",
         "bat"
+      ],
+      "stories": [
+        [
+          "상원고가 편하다",
+          "2023~25시즌 상원고 타율 .368 (19타수 7안타) · 그 외 .235",
+          "bat"
+        ],
+        [
+          "3루수로 적힌 날엔 달랐다",
+          "2023~24시즌 3루수 표기 타율 .500 (8타수 4안타) · 그 외 .263",
+          "bat"
+        ],
+        [
+          "초반부터 배트가 뜨거웠다",
+          "2023~25시즌 1~3회 · 25타수 9안타 .360 · 나머지 .182",
+          "bat"
+        ]
       ]
     },
     {
@@ -451,9 +656,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "타점 몰아치기",
-        "2026.09.13 이지스전 · 한 경기 4타점",
+        "두 타수로 네 점을 불렀다",
+        "2026.09.13 이지스전 · 2타수 2안타 · 4타점",
         "bat"
+      ],
+      "stories": [
+        [
+          "두 타수로 네 점을 불렀다",
+          "2026.09.13 이지스전 · 2타수 2안타 · 4타점",
+          "bat"
+        ],
+        [
+          "유격수로 적힌 날은 .600",
+          "2024~26시즌 유격수 표기 타율 .600 (15타수 9안타) · 그 외 .356",
+          "bat"
+        ],
+        [
+          "3번 타석에 맞는 리듬",
+          "2023~25시즌 3번 타순 타율 .615 (13타수 8안타) · 그 외 .376",
+          "bat"
+        ],
+        [
+          "대구고에선 배트가 달랐다",
+          "2023~26시즌 대구고 타율 .542 (24타수 13안타) · 그 외 .356",
+          "bat"
+        ]
       ]
     },
     {
@@ -492,9 +719,21 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "홈을 밟은 날",
-        "2025시즌 독도코리아전 · 한 경기 3득점",
-        "steal"
+        "태양이 뜨는 2번",
+        "2024~25시즌 2번 타순 타율 .500 (24타수 12안타) · 그 외 .333",
+        "bat"
+      ],
+      "stories": [
+        [
+          "태양이 뜨는 2번",
+          "2024~25시즌 2번 타순 타율 .500 (24타수 12안타) · 그 외 .333",
+          "bat"
+        ],
+        [
+          "오후에 살아나는 배트",
+          "2023~25시즌 오후 경기 타율 .439 (41타수 18안타) · 그 외 .310",
+          "sun"
+        ]
       ]
     },
     {
@@ -529,9 +768,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "담장을 넘긴 날",
-        "2025시즌 오키도키전 · 홈런 1개 · 5타점",
+        "레드스카이전, 멀티히트가 반복됐다",
+        "2024~25시즌 레드스카이전 멀티히트 2경기 · 그 경기들 합계 6타수 4안타",
         "bat"
+      ],
+      "stories": [
+        [
+          "레드스카이전, 멀티히트가 반복됐다",
+          "2024~25시즌 레드스카이전 멀티히트 2경기 · 그 경기들 합계 6타수 4안타",
+          "bat"
+        ],
+        [
+          "칸텍스만 만나면",
+          "2023~24시즌 칸텍스 타율 .875 (8타수 7안타) · 그 외 .532",
+          "bat"
+        ],
+        [
+          "대구고에선 일곱 할",
+          "2023~25시즌 대구고 타율 .700 (30타수 21안타) · 그 외 .533",
+          "bat"
+        ],
+        [
+          "레드스카이전엔 장타가 나왔다",
+          "2024~25시즌 확인된 레드스카이전 2경기에서 장타 3개",
+          "bat"
+        ],
+        [
+          "출루한 뒤가 더 바빴다",
+          "2026.07.26 패거리B전 · 2안타 · 4도루 · 4득점",
+          "steal"
+        ]
       ]
     },
     {
@@ -566,9 +832,16 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "담장을 넘긴 날",
-        "2023시즌 리커버스전 · 홈런 1개 · 3득점",
+        "끝 타순에서 .750",
+        "2023·25·26시즌 9번 타순 타율 .750 (8타수 6안타) · 그 외 .309",
         "bat"
+      ],
+      "stories": [
+        [
+          "끝 타순에서 .750",
+          "2023·25·26시즌 9번 타순 타율 .750 (8타수 6안타) · 그 외 .309",
+          "bat"
+        ]
       ]
     },
     {
@@ -607,9 +880,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "배트가 뜨거웠던 날",
-        "2026.07.26 패거리B전 · 3타수 3안타",
+        "2회 3루타부터 멈추지 않았다",
+        "2026.07.26 패거리B전 · 2회 3루타 포함 3타수 3안타",
         "bat"
+      ],
+      "stories": [
+        [
+          "2회 3루타부터 멈추지 않았다",
+          "2026.07.26 패거리B전 · 2회 3루타 포함 3타수 3안타",
+          "bat"
+        ],
+        [
+          "8번 타순의 반전",
+          "2023·25시즌 8번 타순 타율 .706 (17타수 12안타) · 그 외 .296",
+          "bat"
+        ],
+        [
+          "해 뜨면 먼저 치는 타자",
+          "2023~26시즌 오전 경기 타율 .471 (51타수 24안타) · 그 외 .306",
+          "sun"
+        ],
+        [
+          "대구고에선 배트가 달랐다",
+          "2023·25·26시즌 대구고 타율 .533 (15타수 8안타) · 그 외 .393",
+          "bat"
+        ]
       ]
     },
     {
@@ -644,9 +939,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "배트가 뜨거웠던 날",
-        "2024시즌 레드스카이전 · 3타수 3안타",
+        "철민 다음은 내 차례",
+        "2023~24시즌 이철민 직후 · 8타수 3안타 .375 (그 외 .219)",
         "bat"
+      ],
+      "stories": [
+        [
+          "철민 다음은 내 차례",
+          "2023~24시즌 이철민 직후 · 8타수 3안타 .375 (그 외 .219)",
+          "bat"
+        ],
+        [
+          "럭키 세븐",
+          "2024~26시즌 7번 타순 타율 .474 (19타수 9안타) · 그 외 .250",
+          "bat"
+        ],
+        [
+          "해 뜨면 먼저 치는 타자",
+          "2023~26시즌 오전 경기 타율 .406 (32타수 13안타) · 그 외 .268",
+          "sun"
+        ],
+        [
+          "4회부터 다른 타자",
+          "2023~26시즌 4회 이후 · 21타수 10안타 .476 · 나머지 .269",
+          "bat"
+        ],
+        [
+          "우익수로 적힌 날엔 달랐다",
+          "2023~24시즌 우익수 표기 타율 .455 (11타수 5안타) · 그 외 .295",
+          "bat"
+        ]
       ]
     },
     {
@@ -672,9 +994,16 @@
       "positions": [],
       "fieldRole": "",
       "highlight": [
-        "타점 몰아치기",
-        "2024시즌 흥청망청전 · 한 경기 3타점",
+        "삼진 칸을 비워뒀다",
+        "2026시즌 13타석 · 삼진 0개",
         "bat"
+      ],
+      "stories": [
+        [
+          "삼진 칸을 비워뒀다",
+          "2026시즌 13타석 · 삼진 0개",
+          "bat"
+        ]
       ]
     },
     {
@@ -717,9 +1046,36 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2026.04.19 엑스터시전 · 한 경기 3도루",
-        "steal"
+        "타자로 3득점, 투수로 0실점",
+        "2026.12.13 슈퍼나인전 · 타자로 3득점 · 투수로 2이닝 무실점",
+        "k"
+      ],
+      "stories": [
+        [
+          "타자로 3득점, 투수로 0실점",
+          "2026.12.13 슈퍼나인전 · 타자로 3득점 · 투수로 2이닝 무실점",
+          "k"
+        ],
+        [
+          "대구고의 범희",
+          "2023~26시즌 대구고 타율 .429 (21타수 9안타) · 그 외 .232",
+          "bat"
+        ],
+        [
+          "24년과 25년, 타석이 달라졌다",
+          "확보한 경기 타율 2024년 .143 (14타수) → 2025년 .400 (25타수)",
+          "bat"
+        ],
+        [
+          "블루웨이브전엔 장타가 나왔다",
+          "2023·25시즌 확인된 블루웨이브전 2경기에서 장타 3개",
+          "bat"
+        ],
+        [
+          "출루한 뒤가 더 바빴다",
+          "2026.04.19 엑스터시전 · 0안타 · 3도루 · 2득점",
+          "steal"
+        ]
       ]
     },
     {
@@ -750,9 +1106,16 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "기록지에 남긴 안타",
-        "2024시즌 KBT한전전 · 2타수 1안타",
+        "5회, 대타 한 번에",
+        "2026.05.31 바스터즈B전 · 대타 안타 · 1타점 1득점",
         "bat"
+      ],
+      "stories": [
+        [
+          "5회, 대타 한 번에",
+          "2026.05.31 바스터즈B전 · 대타 안타 · 1타점 1득점",
+          "bat"
+        ]
       ]
     },
     {
@@ -791,9 +1154,21 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2024시즌 블랙호크스전 · 한 경기 4도루",
-        "steal"
+        "오후가 되면 다른 타자",
+        "2023~26시즌 오후 경기 타율 .444 (18타수 8안타) · 그 외 .100",
+        "sun"
+      ],
+      "stories": [
+        [
+          "오후가 되면 다른 타자",
+          "2023~26시즌 오후 경기 타율 .444 (18타수 8안타) · 그 외 .100",
+          "sun"
+        ],
+        [
+          "1번 타석에 맞는 리듬",
+          "2024~25시즌 1번 타순 타율 .500 (10타수 5안타) · 그 외 .333",
+          "bat"
+        ]
       ]
     },
     {
@@ -819,9 +1194,16 @@
       "positions": [],
       "fieldRole": "지명타자 1경기",
       "highlight": [
-        "타점 몰아치기",
-        "2024시즌 흥청망청전 · 한 경기 3타점",
-        "bat"
+        "안타 없이 밟은 홈",
+        "2026.12.13 슈퍼나인전 · 지명타자로 출전, 안타 없이 1득점",
+        "steal"
+      ],
+      "stories": [
+        [
+          "안타 없이 밟은 홈",
+          "2026.12.13 슈퍼나인전 · 지명타자로 출전, 안타 없이 1득점",
+          "steal"
+        ]
       ]
     },
     {
@@ -870,9 +1252,31 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "담장을 넘긴 날",
-        "2026.12.13 슈퍼나인전 · 홈런 1개 · 3타수 3안타 · 3득점",
+        "세 타수, 세 안타, 세 번 홈",
+        "2026.12.13 슈퍼나인전 · 3타수 3안타 · 홈런 1개 · 3득점",
         "bat"
+      ],
+      "stories": [
+        [
+          "세 타수, 세 안타, 세 번 홈",
+          "2026.12.13 슈퍼나인전 · 3타수 3안타 · 홈런 1개 · 3득점",
+          "bat"
+        ],
+        [
+          "상원고에서 깨어나는 배트",
+          "2023~26시즌 상원고 타율 .583 (12타수 7안타) · 그 외 .158",
+          "bat"
+        ],
+        [
+          "오후에 살아나는 배트",
+          "2023~26시즌 오후 경기 타율 .583 (12타수 7안타) · 그 외 .158",
+          "sun"
+        ],
+        [
+          "우익수로 적힌 날엔 달랐다",
+          "2024·26시즌 우익수 표기 타율 .667 (9타수 6안타) · 그 외 .250",
+          "bat"
+        ]
       ]
     },
     {
@@ -897,11 +1301,8 @@
       },
       "positions": [],
       "fieldRole": "",
-      "highlight": [
-        "안타 없이 만든 2타점",
-        "2023.09.24 액스터시전 · 2타점 · 2득점",
-        "bat"
-      ]
+      "highlight": null,
+      "stories": []
     },
     {
       "name": "박지민",
@@ -953,9 +1354,26 @@
       ],
       "fieldRole": "",
       "highlight": [
-        "베이스 도둑",
-        "2026.08.23 엑스터시전 · 한 경기 3도루",
+        "타수는 하나, 도루는 셋",
+        "2026.08.23 엑스터시전 · 1타수 1안타 · 볼넷 2개 · 3도루",
         "steal"
+      ],
+      "stories": [
+        [
+          "타수는 하나, 도루는 셋",
+          "2026.08.23 엑스터시전 · 1타수 1안타 · 볼넷 2개 · 3도루",
+          "steal"
+        ],
+        [
+          "삼진 칸을 비워뒀다",
+          "2026시즌 17타석 · 삼진 0개",
+          "bat"
+        ],
+        [
+          "치고, 불러들이고, 들어왔다",
+          "2026.07.26 패거리B전 · 4타수 2안타 · 2타점 · 2득점",
+          "bat"
+        ]
       ]
     },
     {
@@ -981,9 +1399,16 @@
       "positions": [],
       "fieldRole": "대주자 1경기",
       "highlight": [
-        "대주자로 만든 1점",
-        "2026.07.26 패거리B전 · 대주자 출전 후 1득점",
+        "방망이 없이 홈까지",
+        "2026.07.26 패거리B전 · 대주자 출전, 타석 없이 1득점",
         "steal"
+      ],
+      "stories": [
+        [
+          "방망이 없이 홈까지",
+          "2026.07.26 패거리B전 · 대주자 출전, 타석 없이 1득점",
+          "steal"
+        ]
       ]
     }
   ]
@@ -1049,7 +1474,8 @@ const metrics=(label,value)=>'<div><label>'+h(label)+'</label><b>'+h(value)+'</b
 const stealIcon='<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#1a1e30"/><path d="M20 8 31 19 20 30 9 19Z" fill="none" stroke="#ff945c" stroke-width="2"/><path d="M5 26h9M11 31h7" stroke="#fff1d9" stroke-width="2"/></svg>';
 const glyphs={bat:'<path d="M11 27 26 12l4 4-15 15-4-4Z" fill="#ff945c"/><circle cx="11" cy="12" r="3" fill="#fff1d9"/>',k:'<path d="M14 11v18m12-18L15 22m4-4 8 11" fill="none" stroke="#ff945c" stroke-width="3"/>',sun:'<circle cx="20" cy="20" r="6" fill="#ff945c"/><path d="M20 8v3m0 18v3M8 20h3m18 0h3M12 12l2 2m12 12 2 2m0-16-2 2M14 26l-2 2" stroke="#fff1d9" stroke-width="2"/>'};
 const icon=k=>k==='steal'?stealIcon:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#1a1e30"/>'+glyphs[k in glyphs?k:'bat']+'</svg>';
-function select(p){
+function select(p,storyIndex=0){
+ const story=p.stories?.[storyIndex];
  const b=p.bat,pit=p.pitch;
  $('front').innerHTML='<div class="front-head"><div>RASCAL<small>PLAYER COLLECTION</small></div><span>2026</span></div>'+
  ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+'없음'+'</small>')+'</div>')+
@@ -1060,7 +1486,18 @@ function select(p){
  metrics('타율',rate(b.avg))+metrics('OPS',rate(b.ops))+metrics('안타',count(b.h))+'</div><h3>타격 지표</h3><div class="bars">'+bars.map(([label,v])=>'<div><span>'+label+'</span><span class="track"><i style="width:'+(Number.isFinite(v)?Math.round(Math.min(1,Math.max(0,v))*100):0)+'%"></i></span><b>'+rate(v)+'</b></div>').join('')+
  '</div><div class="metrics">'+[['경기',b.games],['타석',b.pa],['타점',b.rbi],['도루',b.sb]].map(([k,v])=>metrics(k,count(v))).join('')+'</div>'+
  (pit?'<h3>투구 기록</h3><div class="metrics">'+metrics('경기',count(pit.g))+metrics('이닝',innings(pit.outs))+metrics('탈삼진',count(pit.k))+metrics('방어율',rate(pit.era,2))+'</div>':'')+
- (p.highlight?'<div class="badge">'+icon(p.highlight[2])+'<div><strong>'+h(p.highlight[0])+'</strong><small>'+h(p.highlight[1])+'</small></div></div>':'')+'</div>';
+ (story?'<div class="badge">'+icon(story[2])+'<div><strong>'+h(story[0])+'</strong><small>'+h(story[1])+'</small></div></div>':'')+'</div>';
+ const picker=$('story-picker');picker.replaceChildren();
+ picker.hidden=p.stories.length<2;
+ if(!picker.hidden){
+   const caption=document.createElement('span');caption.textContent='특이기록 '+(storyIndex+1)+'/'+p.stories.length;picker.append(caption);
+   for(const [idx,item] of p.stories.entries()){
+     const next=document.createElement('button');next.type='button';next.textContent=String(idx+1);
+     next.setAttribute('aria-label',(idx+1)+'. '+item[0]);next.setAttribute('aria-pressed',String(idx===storyIndex));
+     next.onclick=()=>{select(p,idx);$('story-picker').querySelectorAll('button')[idx]?.focus();};
+     picker.append(next);
+   }
+ }
  for(const button of $('names').children)button.setAttribute('aria-pressed',String(button.textContent===p.name));
 }
 for(const p of players){const btn=document.createElement('button');btn.type='button';btn.textContent=p.name;btn.setAttribute('aria-pressed','false');btn.addEventListener('click',()=>select(p));$('names').append(btn);}
