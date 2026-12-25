@@ -3,6 +3,62 @@
 :root{color-scheme:dark;font-family:system-ui,"Malgun Gothic",sans-serif;--navy:#1a1e30;--orange:#ec5401;--paper:#fbf9f5;--ink:#182234;background:#0f1421;color:#eef2fa}*{box-sizing:border-box}body{margin:0}button,a{font:inherit}main{max-width:1200px;margin:auto;padding:clamp(16px,4vw,48px)}header{display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:space-between;padding:0 0 22px;border-bottom:1px solid #344057}.over{letter-spacing:.18em;color:#ff9770;font-weight:800;font-size:.73rem;margin:0}h1{font-size:clamp(1.9rem,4vw,3.45rem);line-height:1;margin:.38rem 0}.sub{margin:.7rem 0 0;color:#aebbd1;font-size:.91rem}.download{color:#ffd4ba;border:1px solid #46516b;border-radius:6px;padding:.55rem .8rem;text-decoration:none}.grid{display:grid;grid-template-columns:195px minmax(0,1fr);gap:clamp(16px,3vw,32px);margin-top:24px}aside h2{font-size:1rem;margin:0 0 .65rem}.names{display:flex;flex-wrap:wrap;gap:7px}.names button{border:1px solid #3b465f;color:#dbe5f4;background:#1a2438;border-radius:7px;padding:.45rem .63rem;cursor:pointer;font-size:.87rem}.names button[aria-pressed=true]{background:#ffad80;border-color:#ffad80;color:#231724;font-weight:850}button:focus-visible,a:focus-visible{outline:2px solid #ffbe92;outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px);align-items:start}.panel{min-width:0}.panel>h2{margin:0 0 .55rem;color:#aebbd1;font-size:.8rem}.card{aspect-ratio:54/86;width:100%;overflow:hidden;position:relative;container-type:inline-size;box-shadow:0 16px 35px #07080c97}.front{isolation:isolate;background:radial-gradient(ellipse at 8% 32%,#244772 0%,transparent 64%),radial-gradient(ellipse at 100% 58%,#7b3528 0%,transparent 52%),linear-gradient(170deg,#202943,#151a29 55%,#131929)}.front:before,.front:after{content:"";position:absolute;pointer-events:none;z-index:-1}.front:before{inset:0;background:repeating-linear-gradient(146deg,transparent 0 11cqw,#d0e2ff10 11.1cqw 11.3cqw,transparent 11.4cqw 20cqw);mask-image:linear-gradient(transparent,#000 30%,#000 78%,transparent)}.front:after{width:150%;height:4.2cqw;left:-25%;bottom:27%;transform:rotate(-16deg);background:linear-gradient(90deg,#385d90,transparent 52%,#fd8745);box-shadow:0 1.2cqw 0 #e3b19742}.front-head{position:absolute;inset:8% 8% auto;display:flex;justify-content:space-between;color:#fff1df;font-weight:900;letter-spacing:.13em;font-size:5cqw}.front-head small{font-size:2.2cqw;display:block;letter-spacing:.16em;color:#c1d3ec;margin-top:.5cqw}.defense{position:absolute;top:26%;right:8%;width:26%}.defense svg{display:block;width:100%;height:auto}.defense small{display:block;color:#d8e2f8;background:#182239c9;border-radius:1cqw;padding:.55cqw;text-align:center;font-size:2.55cqw}.defense.empty svg{opacity:.48}.front-id{position:absolute;inset:auto 8% 10%;display:grid;grid-template-columns:26% minmax(0,1fr);align-items:end}.front-id:not(.with-number){grid-template-columns:1fr}.number{font-size:clamp(0px,15cqw,300px);line-height:.83;font-style:italic;font-weight:950;letter-spacing:-.1em;background:linear-gradient(175deg,#fff1c6,#f48938 60%,#e64710);color:transparent;background-clip:text}.front-name{font-size:10.4cqw;line-height:1.24;letter-spacing:-.06em;font-style:italic;font-weight:950;color:#fff3d8;text-align:right;overflow-wrap:anywhere}.english{grid-column:1/-1;text-align:right;color:#d4e6ff;font-size:3cqw;letter-spacing:.12em;margin:.42em 0 0}.english:empty{display:none}
 .back{background:var(--paper);color:var(--ink)}.back-inner{padding:7.1cqw 8cqw;font-size:3.65cqw}.back-top{display:flex;justify-content:space-between;font-weight:900;letter-spacing:.1em;font-size:3.6cqw;color:#883d23}.back-id{display:flex;justify-content:space-between;align-items:baseline;margin:2cqw 0 3cqw;border-bottom:.38cqw solid #d6dbe2;padding-bottom:2.3cqw}.back-id strong{font-size:7.6cqw;line-height:1}.back-id span{font-size:5.3cqw;color:#ab4626;font-weight:900}.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5cqw;margin-bottom:4cqw}.hero div{border-radius:1.7cqw;background:#e9edf2;padding:1.55cqw}.hero label,.metrics label{display:block;font-size:3.6cqw;color:#43516a;font-weight:760}.hero b{display:block;font-size:6.6cqw;font-variant-numeric:tabular-nums;line-height:1.2}.hero div:first-child b{color:#aa4728}h3{font-size:4.3cqw;margin:.6em 0 .36em}.bars{display:grid;gap:1.3cqw}.bars>div{display:grid;grid-template-columns:18cqw 1fr 13cqw;align-items:center;gap:1.2cqw}.track{height:2.2cqw;background:#e2e7ed;border-radius:2cqw}.track i{height:100%;display:block;background:linear-gradient(90deg,#254271,#d9622b);border-radius:2cqw}.bars b{text-align:right}.metrics{display:grid;grid-template-columns:repeat(4,1fr);column-gap:1cqw;row-gap:2cqw;padding:2.1cqw 0;margin-top:3cqw;border-top:.35cqw solid #d6dbe2;font-variant-numeric:tabular-nums}.metrics b{font-size:4.6cqw}.note{margin:1cqw 0;font-size:3.1cqw;color:#4c5b73}.badge{display:grid;grid-template-columns:9.5cqw 1fr;align-items:center;gap:2cqw;padding:1.7cqw;margin-top:3cqw;border-radius:2.4cqw;background:#fff0df;border:1px solid #ead3ba}.badge svg{width:8cqw;height:8cqw}.badge strong{display:block;font-size:4.7cqw}.badge small{font-size:3.1cqw}.story-picker{display:flex;flex-wrap:wrap;align-items:center;gap:.36rem;margin-top:.75rem;font-size:.82rem;color:#aebbd1}.story-picker[hidden]{display:none}.story-picker button{min-width:1.9rem;border-radius:6px;border:1px solid #53617a;color:#e5edf8;background:#202b42;padding:.3rem .48rem;cursor:pointer;font-size:.82rem}.story-picker button[aria-pressed=true]{background:#ffb184;color:#211724;border-color:#ffb184;font-weight:800}footer{color:#aebbd1;font-size:.82rem;margin-top:24px}
 @media(max-width:780px){.grid{grid-template-columns:1fr}.names{max-height:140px;overflow:auto;padding:2px 3px 6px}}@media(max-width:510px){.cards{grid-template-columns:minmax(0,1fr);max-width:385px;width:100%;margin:auto}.names{max-height:114px}.panel>h2{margin-top:.3rem}}
+/* Responsive 54 × 86 mm back; decoration stays inside the trim. */
+.back{background:#fff;color:#1a1e30;isolation:isolate}
+.mb-inner{height:100%;display:flex;flex-direction:column;gap:3cqw;padding:6.5cqw 6.9cqw 6.2cqw;font-variant-numeric:tabular-nums;line-height:1.2;color:#1a1e30}
+.mb-inner section{margin:0;min-width:0}
+.mb-header{display:flex;align-items:center;justify-content:space-between;gap:3cqw}
+.mb-kicker,.mb-season,.mb-hero-label,.mb-heading,.mb-award,.mb-bottom{font-weight:900;letter-spacing:.09em}
+.mb-kicker{display:flex;gap:1.7cqw;align-items:center;color:#4b5267;font-size:3.55cqw}
+.mb-kicker::before{content:"";width:2.3cqw;height:2.3cqw;transform:rotate(45deg);background:#ec5401;flex:none}
+.mb-name{display:block;font-size:9.6cqw;line-height:1.06;margin-top:1.1cqw;letter-spacing:-.065em;font-weight:950}
+.mb-season{font-size:4.35cqw;color:#1a1e30;background:#f0f1f6;border-radius:90px;padding:1.5cqw 2.3cqw;white-space:nowrap}
+.mb-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.56fr) minmax(0,1fr);align-items:stretch;overflow:hidden;border-radius:3.8cqw;padding:3.1cqw 3.5cqw;min-height:27cqw;background:linear-gradient(119deg,#171b2e 13%,#2c3550 69%,#42435a);color:#fff}
+.mb-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(126deg,transparent 0 65%,#ef6c3433 65.2% 67%,transparent 67.2% 75%,#fd9a6621 75.2%,transparent 95%),repeating-linear-gradient(126deg,transparent 0 5cqw,#b5c4ed22 5.05cqw 5.24cqw,transparent 5.3cqw 6.8cqw);mask-image:linear-gradient(90deg,transparent 34%,#000 87%)}
+.mb-hero::after{content:"";position:absolute;right:0;bottom:0;width:25cqw;height:1.15cqw;background:linear-gradient(90deg,transparent,#ff7a34)}
+.mb-hero-left{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0}
+.mb-hero-label{color:#ffd0b3;font-size:4.1cqw}
+.mb-hero strong{display:block;font-size:14.5cqw;font-weight:950;letter-spacing:-.065em;line-height:.94;color:#fff;margin-top:1cqw}
+.mb-hero-aside{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:2.3cqw;padding-left:3.1cqw;border-left:1px solid #ffffff42}
+.mb-hero-aside .mb-metric span{color:#e0e4f3}
+.mb-hero-aside .mb-metric b{color:#fff;font-size:5.2cqw}
+.mb-metric{min-width:0}
+.mb-metric span,.mb-metric b{display:block}
+.mb-metric span{font-size:3.85cqw;color:#4d536a;font-weight:750;white-space:nowrap}
+.mb-metric b{font-weight:900;font-size:5.05cqw;line-height:1.13;letter-spacing:-.055em;margin-top:.45cqw;white-space:nowrap}
+.mb-heading{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 1.6cqw;font-size:4.4cqw;letter-spacing:-.015em}
+.mb-heading span{font-size:3.25cqw;color:#51566a;letter-spacing:.055em}
+.mb-chart-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4cqw}
+.mb-chart{min-width:0;border-radius:2.45cqw;background:#f0f1f6;padding:1.8cqw 1.9cqw 1.75cqw}
+.mb-chart span,.mb-chart b{display:block}
+.mb-chart span{font-size:3.8cqw;font-weight:800;color:#4d536a}
+.mb-chart b{font-size:5.75cqw;line-height:1.1;margin:.3cqw 0 1.15cqw;letter-spacing:-.04em}
+.mb-track{height:.88cqw;display:block;border-radius:99px;background:#d2d7e4;overflow:hidden}
+.mb-track i{height:100%;display:block;background:linear-gradient(90deg,#363f68,#6677a8);border-radius:99px}
+.mb-chart:first-child .mb-track i{background:linear-gradient(90deg,#bd4100,#f26921)}
+.mb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.45cqw 1cqw;align-items:start}
+.mb-grid .mb-metric{border-left:1px solid #dde0ea;padding-left:1.35cqw}
+.mb-pitch{padding:1.95cqw 2.05cqw 2cqw;border-radius:2.6cqw;background:#f1f3f7}
+.mb-pitch .mb-heading{margin-bottom:1.25cqw}
+.mb-pitch .mb-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.mb-story{display:grid;grid-template-columns:9.1cqw minmax(0,1fr);align-items:start;gap:1.85cqw;background:linear-gradient(115deg,#ffecdf,#fff5ed 62%,#fbf4f2);padding:1.9cqw 2.05cqw;border-radius:2.8cqw;color:#1a1e30;border:1px solid #f4dcd0}
+.mb-story svg{width:8.8cqw;height:8.8cqw;display:block}
+.mb-award{display:block;font-size:3.15cqw;color:#963400;line-height:1.06}
+.mb-story strong{display:block;font-size:4.55cqw;line-height:1.22;letter-spacing:-.038em;margin:.55cqw 0 .55cqw;overflow-wrap:anywhere}
+.mb-story small{display:block;font-size:4.0cqw;line-height:1.32;letter-spacing:-.035em;color:#444458;overflow-wrap:anywhere}
+.mb-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:1.45cqw;border-top:1px solid #e3e6ed;color:#49516a;font-size:3.25cqw;line-height:1}
+.mb-bottom span:last-child{color:#a83800}
+/* Keep the complete two-way card inside the 54:86 frame. */
+.mb-inner{gap:1.48cqw;padding-block:5.1cqw 4.8cqw}
+.mb-hero{min-height:23cqw;padding-block:2.5cqw}
+.mb-hero strong{font-size:13.55cqw}
+.mb-heading{margin-bottom:1.05cqw}
+.mb-pitch .mb-heading{margin-bottom:.85cqw}
+.mb-grid{row-gap:.95cqw}
+.mb-bottom{padding-top:1.1cqw}
+
+.mb-story small{word-break:keep-all}
+
 </style></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
 <div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div></article><article class="panel"><h2>뒷면</h2><div class="card back" id="back"></div><nav class="story-picker" id="story-picker" aria-label="특이기록 선택" hidden></nav></article></section></div>
 <footer>2026 시즌 엑셀 집계 기준 · ‘—’는 원본에 값이 없거나 해당 기록이 없음을 뜻해요. 특이기록은 2026년에 나온 기록 또는 여러 시즌의 코모도 기록지를 합산한 비교예요. 수비장은 확인된 2026 라인업에서의 포지션별 경기 수 기준이에요. 실제 수비 이닝은 아니에요. 수비장의 ‘없음’은 확인된 수비 위치가 없다는 뜻이에요.</footer></main>
@@ -1474,19 +1530,34 @@ const metrics=(label,value)=>'<div><label>'+h(label)+'</label><b>'+h(value)+'</b
 const stealIcon='<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#1a1e30"/><path d="M20 8 31 19 20 30 9 19Z" fill="none" stroke="#ff945c" stroke-width="2"/><path d="M5 26h9M11 31h7" stroke="#fff1d9" stroke-width="2"/></svg>';
 const glyphs={bat:'<path d="M11 27 26 12l4 4-15 15-4-4Z" fill="#ff945c"/><circle cx="11" cy="12" r="3" fill="#fff1d9"/>',k:'<path d="M14 11v18m12-18L15 22m4-4 8 11" fill="none" stroke="#ff945c" stroke-width="3"/>',sun:'<circle cx="20" cy="20" r="6" fill="#ff945c"/><path d="M20 8v3m0 18v3M8 20h3m18 0h3M12 12l2 2m12 12 2 2m0-16-2 2M14 26l-2 2" stroke="#fff1d9" stroke-width="2"/>'};
 const icon=k=>k==='steal'?stealIcon:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#1a1e30"/>'+glyphs[k in glyphs?k:'bat']+'</svg>';
+// Records and story-selection state remain in the existing season model.
+const mbStat=(label,value)=>`<div class="mb-metric"><span>${h(label)}</span><b>${h(value)}</b></div>`;
+const mbCount=(label,value)=>mbStat(label,count(value));
+const mbHeading=(title,short)=>`<h3 class="mb-heading">${h(title)}<span aria-hidden="true">${h(short)}</span></h3>`;
+const mbRatio=(label,val,max)=>`<div class="mb-chart"><span>${h(label)}</span><b>${rate(val)}</b><span class="mb-track" aria-hidden="true"><i style="width:${Number.isFinite(val)?Math.max(0,Math.min(100,val/max*100)):0}%"></i></span></div>`;
+function renderModernBack(p,story){
+ const b=p.bat,pit=p.pitch;
+ // SLG can reach 4.000; put its real value on the card even when a very
+ // high value would exceed the team-scale chart maximum.
+ const slgScale=Math.max(1,...players.map(x=>Number(x.bat.slg)||0));
+ return `<div class="mb-inner" data-design="season-lab">
+  <div class="mb-header"><div><div class="mb-kicker">RASCAL / 선수 기록</div><strong class="mb-name">${h(p.name)}</strong></div><span class="mb-season">2026${p.number?' · #'+h(p.number):''}</span></div>
+  <section class="mb-hero" aria-label="2026 주요 기록"><div class="mb-hero-left"><span class="mb-hero-label">시즌 타율</span><strong>${rate(b.avg)}</strong></div><div class="mb-hero-aside">${mbStat('OPS',rate(b.ops))}${mbCount('안타',b.h)}</div></section>
+  <section aria-label="타격 비율 차트">${mbHeading('타격 지표','RATE PROFILE')}<div class="mb-chart-grid">${mbRatio('타율',b.avg,1)}${mbRatio('출루율',b.obp,1)}${mbRatio('장타율',b.slg,slgScale)}</div></section>
+  <section>${mbHeading('시즌 타격','BATTING')}<div class="mb-grid">${[['경기',b.games],['타석',b.pa],['득점',b.r],['타점',b.rbi],['도루',b.sb],['2루타',b.doubles],['3루타',b.triples],['홈런',b.hr]].map(([k,v])=>mbCount(k,v)).join('')}</div></section>
+  ${pit?`<section class="mb-pitch">${mbHeading('시즌 투구','PITCHING')}<div class="mb-grid">${mbCount('경기',pit.g)}${mbStat('이닝',innings(pit.outs))}${mbCount('탈삼진',pit.k)}${mbStat('방어율',rate(pit.era,2))}${mbStat('승–패',Number.isFinite(pit.w)&&Number.isFinite(pit.l)?pit.w+'–'+pit.l:'—')}</div></section>`:''}
+  ${story?`<section class="mb-story">${icon(story[2])}<div><span class="mb-award">특이기록</span><strong>${h(story[0])}</strong><small>${h(story[1])}</small></div></section>`:''}
+  <div class="mb-bottom"><span>RASCAL BASEBALL</span><span>2026 SEASON</span></div>
+ </div>`;
+}
+
 function select(p,storyIndex=0){
  const story=p.stories?.[storyIndex];
- const b=p.bat,pit=p.pitch;
  $('front').innerHTML='<div class="front-head"><div>RASCAL<small>PLAYER COLLECTION</small></div><span>2026</span></div>'+
  ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+'없음'+'</small>')+'</div>')+
  '<div class="front-id'+(p.number?' with-number':'')+'">'+(p.number?'<span class="number">'+h(p.number)+'</span>':'')+
  '<strong class="front-name">'+h(p.name)+'</strong><p class="english">'+h(p.english)+'</p></div>';
- const bars=[['타율',b.avg],['출루율',b.obp],['장타율',b.slg]];
- $('back').innerHTML='<div class="back-inner"><div class="back-top"><span>RASCAL</span><span>2026 SEASON</span></div><div class="back-id"><strong>'+h(p.name)+'</strong><span>'+h(p.number)+'</span></div><div class="hero">'+
- metrics('타율',rate(b.avg))+metrics('OPS',rate(b.ops))+metrics('안타',count(b.h))+'</div><h3>타격 지표</h3><div class="bars">'+bars.map(([label,v])=>'<div><span>'+label+'</span><span class="track"><i style="width:'+(Number.isFinite(v)?Math.round(Math.min(1,Math.max(0,v))*100):0)+'%"></i></span><b>'+rate(v)+'</b></div>').join('')+
- '</div><div class="metrics">'+[['경기',b.games],['타석',b.pa],['타점',b.rbi],['도루',b.sb]].map(([k,v])=>metrics(k,count(v))).join('')+'</div>'+
- (pit?'<h3>투구 기록</h3><div class="metrics">'+metrics('경기',count(pit.g))+metrics('이닝',innings(pit.outs))+metrics('탈삼진',count(pit.k))+metrics('방어율',rate(pit.era,2))+'</div>':'')+
- (story?'<div class="badge">'+icon(story[2])+'<div><strong>'+h(story[0])+'</strong><small>'+h(story[1])+'</small></div></div>':'')+'</div>';
+ $('back').innerHTML=renderModernBack(p,story);
  const picker=$('story-picker');picker.replaceChildren();
  picker.hidden=p.stories.length<2;
  if(!picker.hidden){
