@@ -57,7 +57,8 @@
 .rg-choice:has(input:disabled){opacity:.65}
 .rg-explain{margin:.5rem 0 0;color:#b4c0d5;font-size:.75rem;line-height:1.35}
 .rg-gauge[data-score="0"] .rg-track{background:#f5e6e9;box-shadow:inset 0 0 0 1px #e3b1ba}
-</style><link rel="stylesheet" href="./rascal-photo-picker.css"></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
+</style><link rel="stylesheet" href="./rascal-photo-picker.css"><style>.front-letter{position:absolute;z-index:2;display:block;object-fit:fill;pointer-events:none}.front-name-art{filter:drop-shadow(0 .72cqw 1.3cqw #080b16d4)}.front-letter-english{position:absolute;z-index:2;right:8.5%;top:91%;margin:0;font-weight:700;font-size:2.55cqw;letter-spacing:.12em;color:#f9eada}</style>
+<script src="./card-lettering-2026/bundle.js"></script></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
 <div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div>
 <details class="rp-panel" id="rp-panel">
  <summary>선수 사진 선택 · 내 브라우저</summary>
@@ -1763,11 +1764,19 @@ import('./rascal-photo-picker.js').then(({attachPhotoPicker})=>{
 });
 if(location.hash==='#front')photoPanel.open=true;
 
+function frontLettering(p){
+ const b=window.rascal2026Lettering, a=b&&Object.hasOwn(b.assets,p.name)?b.assets[p.name]:null;
+ if(!a)return '<div class="front-id'+(p.number?' with-number':'')+'">'+(p.number?'<span class="number">'+h(p.number)+'</span>':'')+'<strong class="front-name">'+h(p.name)+'</strong><p class="english">'+h(p.english)+'</p></div>';
+ const q=b.layout, box=(x,y,w,h)=>'left:'+x/692*100+'%;top:'+y/1102*100+'%;width:'+w/692*100+'%;height:'+h/1102*100+'%;';
+ const art=(f,cls,txt,loc)=>'<img class="front-letter '+cls+'" src="./card-lettering-2026/'+h(f)+'" alt="'+h(txt)+'" style="'+loc+'">';
+ const n=a.number&&q.on?art(a.number,'front-jersey-art',a.jersey,box(q.x,q.y,q.w,q.h)):'';
+ const name=q.nameOn?art(a.name,'front-name-art',p.name,box(q.nx,q.ny,q.nw,q.nh)):'';
+ return n+name+'<p class="front-letter-english">'+h(p.english)+'</p>';
+}
 function select(p){active=p;
  $('front').innerHTML='<div class="front-head"><div>RASCAL<small>PLAYER COLLECTION</small></div><span>2026</span></div>'+
  ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+'없음'+'</small>')+'</div>')+
- '<div class="front-id'+(p.number?' with-number':'')+'">'+(p.number?'<span class="number">'+h(p.number)+'</span>':'')+
- '<strong class="front-name">'+h(p.name)+'</strong><p class="english">'+h(p.english)+'</p></div>';
+ frontLettering(p);
  photoPicker?.select(p);
  paintBack();storyChoices();syncInputs();
  for(const button of $('names').children)button.setAttribute('aria-pressed',String(button.textContent===p.name));
