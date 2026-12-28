@@ -57,8 +57,16 @@
 .rg-choice:has(input:disabled){opacity:.65}
 .rg-explain{margin:.5rem 0 0;color:#b4c0d5;font-size:.75rem;line-height:1.35}
 .rg-gauge[data-score="0"] .rg-track{background:#f5e6e9;box-shadow:inset 0 0 0 1px #e3b1ba}
-</style></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
-<div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div></article><article class="panel" id="back-panel"><h2>뒷면</h2><div class="card back" id="back"></div><button id="rg-toggle" class="rg-action rg-primary" type="button">컴포넌트 편집</button>
+</style><link rel="stylesheet" href="./rascal-photo-picker.css"></head><body><main><header><div><p class="over">RASCAL BASEBALL / 2026</p><h1>선수 카드</h1><p class="sub">선수 이름을 누르면 앞면과 뒷면이 함께 바뀌어요.</p></div><a class="download" href="./rascal-stats-2026.csv" download>시즌 기록 CSV</a></header>
+<div class="grid"><aside aria-label="선수 목록"><h2 id="roster-title">2026 선수</h2><div class="names" id="names"></div></aside><section class="cards" aria-label="선수 카드 미리보기" aria-live="polite"><article class="panel"><h2>앞면</h2><div class="card front" id="front"></div>
+<details class="rp-panel" id="rp-panel">
+ <summary>선수 사진 선택 · 내 브라우저</summary>
+ <h3 id="rp-title">사진 후보</h3>
+ <div class="rp-choices" id="rp-choices" aria-labelledby="rp-title"></div>
+ <p>배경을 제거한 PNG·WebP를 불러오세요. 예: 김형준-1.png ~ 김형준-5.png. 사진과 선택은 이 브라우저에만 저장돼요.</p>
+ <input type="file" id="rp-files" multiple accept=".png,.webp,image/png,image/webp" aria-label="선수 사진 파일 불러오기">
+ <p id="rp-status" role="status"></p>
+</details></article><article class="panel" id="back-panel"><h2>뒷면</h2><div class="card back" id="back"></div><button id="rg-toggle" class="rg-action rg-primary" type="button">컴포넌트 편집</button> <a class="rp-edit-link" href="?edit=1#front">앞면 사진 설정</a>
 <div class="story-picker" id="story-picker"></div>
 <div class="rg-editor" id="rg-editor" hidden>
  <h3>뒷면 컴포넌트 편집</h3>
@@ -1744,17 +1752,29 @@ $('rg-import').onchange=async e=>{
  }catch{announce('카드 편집기 또는 기존 특이기록 사이트에서 받은 JSON을 선택해 주세요.');}finally{e.target.value='';}
 };
 
+const photoPanel=$('rp-panel');
+let photoPicker=null;
+import('./rascal-photo-picker.js').then(({attachPhotoPicker})=>{
+ photoPicker=attachPhotoPicker({players,front:$('front'),panel:photoPanel});
+ photoPicker.select(active);
+}).catch(()=>{
+ $('rp-files').disabled=true;
+ $('rp-status').textContent='사진 편집기를 불러오지 못했어요.';
+});
+if(location.hash==='#front')photoPanel.open=true;
+
 function select(p){active=p;
  $('front').innerHTML='<div class="front-head"><div>RASCAL<small>PLAYER COLLECTION</small></div><span>2026</span></div>'+
  ('<div class="defense'+(p.positions.length?'':' empty')+'">'+defensiveField(p.positions,{label:p.positions.length?'2026 확인된 라인업 기준':'2026 수비 라인업 미확인',id:'public-card-field'})+(p.positions.length?'':'<small>'+'없음'+'</small>')+'</div>')+
  '<div class="front-id'+(p.number?' with-number':'')+'">'+(p.number?'<span class="number">'+h(p.number)+'</span>':'')+
  '<strong class="front-name">'+h(p.name)+'</strong><p class="english">'+h(p.english)+'</p></div>';
+ photoPicker?.select(p);
  paintBack();storyChoices();syncInputs();
  for(const button of $('names').children)button.setAttribute('aria-pressed',String(button.textContent===p.name));
 }
 for(const p of players){const btn=document.createElement('button');btn.type='button';btn.textContent=p.name;btn.setAttribute('aria-pressed','false');btn.addEventListener('click',()=>select(p));$('names').append(btn);}
 $('roster-title').textContent='2026 선수 · '+players.length+'명';
 select(active);
-if(new URL(location.href).searchParams.get('edit')==='1')setEdit(true);
+if(new URL(location.href).searchParams.get('edit')==='1'&&location.hash!=='#front')setEdit(true);
 if(location.hash==='#back')requestAnimationFrame(()=>$('back-panel').scrollIntoView({block:'start'}));
 </script></body></html>
